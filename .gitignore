@@ -3,12 +3,18 @@ original/
 
 # Decompiled files (large)
 decompiled/
-patched/
 
 # Build output
 build/
 *.apk
 *.apks
+
+# Research files (large)
+research/
+
+# Temporary files
+temp/
+*.tmp
 
 # IDE
 .idea/
@@ -22,3 +28,15 @@ Thumbs.db
 # Signing keys
 *.keystore
 *.jks
+
+# Large library files
+*.so
+*.dll
+
+# Unity files
+*.unity3d
+*.asset
+*.resources
+
+# Logs
+*.log
